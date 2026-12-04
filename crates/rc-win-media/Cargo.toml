@@ -1,0 +1,14 @@
+[package]
+name = "rc-win-media"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rc-types.workspace = true
+rc-capture.workspace = true
+rc-encode.workspace = true
+rc-decode.workspace = true
+windows.workspace = true
+tracing.workspace = true

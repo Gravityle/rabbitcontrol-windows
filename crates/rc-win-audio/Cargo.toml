@@ -1,0 +1,11 @@
+[package]
+name = "rc-win-audio"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rc-audio.workspace = true
+windows.workspace = true
+tracing.workspace = true

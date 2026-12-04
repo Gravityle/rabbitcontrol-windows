@@ -1,0 +1,27 @@
+[package]
+name = "rc-win-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rc-win-platform = { path = "../rc-win-platform" }
+rc-win-render = { path = "../rc-win-render" }
+rc-win-media = { path = "../rc-win-media" }
+rc-win-input = { path = "../rc-win-input" }
+rc-types.workspace = true
+rc-capture.workspace = true
+rc-encode.workspace = true
+rc-decode.workspace = true
+rc-render.workspace = true
+rc-input.workspace = true
+rc-audio.workspace = true
+rc-session.workspace = true
+rc-tools.workspace = true
+rc-client-core.workspace = true
+windows.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
